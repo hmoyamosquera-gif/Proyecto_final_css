@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #070b19;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+/* Barra superior */
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  border-bottom: 1px solid #1e293b;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.menu a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+#boton-color {
+  background-color: #4f5ef7;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#boton-color:hover {
+  background-color: #3b49df;
+}
+
+/* Sección de proyectos */
+.proyectos {
+  padding: 35px 40px;
+}
+
+.proyectos h2 {
+  font-size: 24px;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.contenedor-proyectos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: #0d1326;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 16px;
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta a {
+  display: block;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.tarjeta img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  color: #cbd5e1;
+}
+
+.tarjeta h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.tarjeta p {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #94a3b8;
+  margin-bottom: 14px;
+}
+/* cambio de color */
+body.otro-color {
+  background-color: #05d5f5;
+  color: #ffffff;
+}
+body.otro-color .barra {
+    background-color: #0000ff;
+    color: #000000;
+
+}
+
+body.otro-color .tarjeta {
+  background-color: #eb1313;
+  border-color: #0000ff;
+  color: #000000;
+}
+
+body.otro-color #boton-color {
+  background-color: #d80000;
+  color: #000000;
+}

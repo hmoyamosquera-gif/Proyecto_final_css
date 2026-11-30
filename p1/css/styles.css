@@ -1,0 +1,164 @@
+:root {
+    --color-primary: #8a2be2;
+    --color-fondo-pagina: #121212;
+    --color-fondo-tarjeta: #1f1f1f;
+    --color-texto: #ffffff;
+    --color-texto-secundario: #b0b0b0;
+    --color-borde: #333333;
+    --color-hover: #7b1fa2;
+}
+
+/* Tema alternativo: Cambia TODOS los valores de las variables al hacer clic */
+.oscuro {
+    --color-primary: #ff0717;
+    --color-fondo-pagina: #f5f5f7;
+    --color-fondo-tarjeta: #ffffff;
+    --color-texto: #111111;
+    --color-texto-secundario: #555555;
+    --color-borde: #dcdcdc;
+    --color-hover: #d3000d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-texto);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+
+header {
+    background-color: var(--color-fondo-tarjeta);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--color-primary);
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--color-primary);
+    transition: color 0.4s ease;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--color-primary);
+}
+
+.titulo.pagina {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.titulo.pagina h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: var(--color-texto);
+    transition: color 0.4s ease;
+}
+
+.titulo.pagina p {
+    font-size: 18px;
+    color: var(--color-texto-secundario);
+    margin-bottom: 30px;
+    transition: color 0.4s ease;
+}
+
+.contenedor-boton {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-get-started {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-get-started:hover {
+    background-color: var(--color-hover);
+}
+
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 50px 60px 50px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: var(--color-fondo-tarjeta);
+    border: 1px solid var(--color-borde);
+    width: 300px;
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.cuadro-icono {
+    width: 50px;
+    height: 50px;
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 20px;
+    border-radius: 4px;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.tarjeta h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--color-texto);
+    transition: color 0.4s ease;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    color: var(--color-texto-secundario);
+    line-height: 1.5;
+    transition: color 0.4s ease;
+}
+
+
+footer {
+    background-color: var(--color-fondo-tarjeta);
+    text-align: center;
+    padding: 20px;
+    color: var(--color-texto-secundario);
+    font-size: 14px;
+    border-top: 1px solid var(--color-borde);
+}

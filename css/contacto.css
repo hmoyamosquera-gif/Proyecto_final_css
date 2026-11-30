@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #070b19;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.menu a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+#boton-color {
+  background-color: #4f5ef7;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.contacto {
+  padding: 40px 50px;
+}
+
+.contacto h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+.contenedor-contacto {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.caja-info,
+.formulario-contacto {
+  background-color: #0d1326;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.caja-info h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.caja-info p {
+  color: #cbd5e1;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulario-contacto label {
+  font-size: 14px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  background-color: #070b19;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.formulario-contacto button {
+  margin-top: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-azul {
+  background-color: #4f5ef7;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Cambio de color */
+body.otro-color .caja-info,
+body.otro-color .formulario-contacto {
+  background-color: #1b6dc9;
+  border-color: #05469f;
+}
+
+body.otro-color .formulario-contacto input,
+body.otro-color .formulario-contacto textarea {
+  background-color: #070b19;
+  color: white;
+}

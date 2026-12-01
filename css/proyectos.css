@@ -133,3 +133,22 @@ body.otro-color #boton-color {
   background-color: #d80000;
   color: #000000;
 }
+/* Celular */
+@media (max-width: 600px) {
+  .barra,
+  .proyectos {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .tarjeta {
+    width: 100%;
+  }
+}

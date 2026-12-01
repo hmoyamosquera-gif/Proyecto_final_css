@@ -139,3 +139,22 @@ body.otro-color .formulario-contacto textarea {
   background-color: #070b19;
   color: white;
 }
+/* Celular */
+@media (max-width: 600px) {
+  .barra,
+  .contacto {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .contenedor-contacto {
+    flex-direction: column;
+  }
+}
